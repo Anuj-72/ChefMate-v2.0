@@ -1,0 +1,15 @@
+# binaries
+chefmate
+*.exe
+*.test
+ 
+# go
+/vendor/
+go.sum
+ 
+# env / secrets
+.env
+*.session
+ 
+# os
+.DS_Store
